@@ -59,24 +59,22 @@ import java.util.Scanner;
 //3 . Plan de Répartition dans une Salle de Classe
 public class Main {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        System.out.print("Entrez le nombre d'étudiants  : ");
-        int N = scanner.nextInt();
-        System.out.print("Entrez le nombre de bancs  : ");
-        int n = scanner.nextInt();
+        Scanner compteur = new Scanner(System.in);
+        System.out.print("Entre le nombre d'étudiants  : ");
+        int N = compteur.nextInt();
+        System.out.print("Entre le nombre de bancs  : ");
+        int M = compteur.nextInt();
         int capacité = 2;
         int etudiant = 1;
-        for (int i = 1; i <= n; i++) {
+        for (int i = 1; i <= M; i++) {
             System.out.print("Banc " + i + " : ");
             int count = 0;
- while (count < capacité && etudiant <= N) {
-            System.out.print("Étudiant " + etudiant);
- etudiant++;
- count++;
-     if (count < capacité && etudiant <= N) {
-         System.out.print(", ");
-     }}
- System.out.println();}
-     if (etudiant <= N) {
-            for (int reste = etudiant; reste <= N; reste++) {
-                System.out.println("Étudiant " + reste + " ne trouve pas de place");}}}}
+            while (count < capacité && etudiant <= N) {
+                System.out.print("Étudiant " + etudiant + " , ");
+                etudiant++;
+                count++;
+                if (count < capacité && etudiant <= N);}
+            System.out.println();}
+        if (etudiant <= N) {
+            for (int j = etudiant ; j <= N; j++) {
+                System.out.println("Erreur");}}}}
